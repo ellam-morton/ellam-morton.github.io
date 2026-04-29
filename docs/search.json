@@ -11,7 +11,7 @@
     "href": "index.html#education",
     "title": "Ella Morton",
     "section": "Education",
-    "text": "Education\nUniversity of XYZ, City | Location | Sept 20XX - June 20XX"
+    "text": "Education\nReed College | Portland, OR | 2022-2026"
   },
   {
     "objectID": "index.html#experience",
@@ -19,5 +19,19 @@
     "title": "Ella Morton",
     "section": "Experience",
     "text": "Experience\nWorkplace | Job title | April 20XX - present"
+  },
+  {
+    "objectID": "Hobbies.html",
+    "href": "Hobbies.html",
+    "title": "Hobbies",
+    "section": "",
+    "text": "Hobbies include…"
+  },
+  {
+    "objectID": "Hobbies.html#header",
+    "href": "Hobbies.html#header",
+    "title": "Hobbies",
+    "section": "Header",
+    "text": "Header\nAdding lists:\n\nitem 1\nitem 2"
   }
 ]

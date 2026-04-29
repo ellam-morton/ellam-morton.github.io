@@ -12,14 +12,14 @@ about: # https://quarto.org/docs/websites/website-about.html
       href: https://github.com/ellam-morton
     - icon: linkedin
       text: LinkedIn
-      href: https://linkedin.com/ella-morton-310270281
+      href: www.linkedin.com/in/ella-morton-310270281/
 ---
 
 A little bit about me and my life. 
 
 ## Education
 
-University of XYZ, City \| Location \| Sept 20XX - June 20XX
+Reed College \| Portland, OR \| 2022-2026
 
 ## Experience
 
