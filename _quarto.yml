@@ -13,6 +13,8 @@ website:
         href: index.qmd
       - text: Hobbies
         href: Hobbies.qmd
+      - text: Blog
+        href: blog.qmd
     tools: 
       - icon: github
         text: Github

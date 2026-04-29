@@ -1,24 +1,10 @@
 [
   {
-    "objectID": "index.html",
-    "href": "index.html",
-    "title": "Ella Morton",
+    "objectID": "blog.html",
+    "href": "blog.html",
+    "title": "Blog",
     "section": "",
-    "text": "A little bit about me and my life."
-  },
-  {
-    "objectID": "index.html#education",
-    "href": "index.html#education",
-    "title": "Ella Morton",
-    "section": "Education",
-    "text": "Education\nReed College | Portland, OR | 2022-2026"
-  },
-  {
-    "objectID": "index.html#experience",
-    "href": "index.html#experience",
-    "title": "Ella Morton",
-    "section": "Experience",
-    "text": "Experience\nWorkplace | Job title | April 20XX - present"
+    "text": "my first blog post\n\n\n\n\n\n\n\n\nApr 27, 2026\n\n\n\n\n\n\n\n\n\n\n\n\nsecond blog post\n\n\n\n\n\n\n\n\nApr 29, 2026\n\n\n\n\n\nNo matching items"
   },
   {
     "objectID": "Hobbies.html",
@@ -33,5 +19,40 @@
     "title": "Hobbies",
     "section": "Header",
     "text": "Header\nAdding lists:\n\nitem 1\nitem 2"
+  },
+  {
+    "objectID": "posts/first blog post.html",
+    "href": "posts/first blog post.html",
+    "title": "my first blog post",
+    "section": "",
+    "text": "First post."
+  },
+  {
+    "objectID": "posts/second blog post.html",
+    "href": "posts/second blog post.html",
+    "title": "second blog post",
+    "section": "",
+    "text": "Second post."
+  },
+  {
+    "objectID": "index.html",
+    "href": "index.html",
+    "title": "Ella Morton",
+    "section": "",
+    "text": "A little bit about me and my life."
+  },
+  {
+    "objectID": "index.html#education",
+    "href": "index.html#education",
+    "title": "Ella Morton",
+    "section": "Education",
+    "text": "Education\nWesleyan University | Middletown, CT | M.A. Astronomy, Expected 2028\nReed College | Portland, OR | B.A. Physics, 2026"
+  },
+  {
+    "objectID": "index.html#experience",
+    "href": "index.html#experience",
+    "title": "Ella Morton",
+    "section": "Experience",
+    "text": "Experience\nWorkplace | Job title | April 20XX - present"
   }
 ]

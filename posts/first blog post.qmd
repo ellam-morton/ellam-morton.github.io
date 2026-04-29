@@ -1,0 +1,7 @@
+---
+title: "my first blog post"
+format: html
+date: "April 27, 2026"
+---
+
+First post.
